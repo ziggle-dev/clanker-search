@@ -1,0 +1,47 @@
+{
+  "name": "clanker-search",
+  "version": "1.0.0",
+  "description": "A powerful search tool for Clanker that provides fast file and text searching with glob patterns and regex support",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "echo \"No tests configured yet\"",
+    "dev": "tsx src/index.ts"
+  },
+  "keywords": [
+    "clanker",
+    "tool",
+    "search",
+    "grep",
+    "find",
+    "glob",
+    "regex"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@ziggler/clanker": "^0.2.6",
+    "fast-glob": "^3.3.2",
+    "minimatch": "^9.0.3"
+  },
+  "peerDependencies": {
+    "ink": "^5.0.0",
+    "react": "^18.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "clanker": {
+    "category": "FileSystem",
+    "capabilities": ["FileRead"],
+    "tags": ["search", "grep", "find", "glob", "regex", "text", "files"],
+    "minVersion": "0.2.0",
+    "author": {
+      "name": "James",
+      "github": "james"
+    }
+  }
+}
